@@ -15,7 +15,7 @@ A small web service that records every login attempt made against our own applic
 | # | Name |
 |---|------|
 | 1 | Omar Rady |
-| 2 | Yussuf Amr |
+| 2 | Youssef Amr |
 | 3 | Mohamed Hany |
 | 4 | Mohamed Abdelrazek |
 | 5 | Mohamed Hatem |
